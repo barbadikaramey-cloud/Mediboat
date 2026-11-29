@@ -15,10 +15,10 @@ dependencies = [
     "bcrypt==4.2.1",
     # ── LLM / Orchestration ─────────────────────────────────────────────────
     "groq==0.13.0",
-    "langchain==0.3.14",
-    "langchain-groq==0.2.3",
-    "langchain-community==0.3.14",
-    "langgraph==0.2.60",
+    "langchain>=0.3.18",
+    "langchain-groq>=0.2.3",
+    "langchain-community>=0.3.14",
+    "langgraph>=0.2.60",
     # ── Vector DB ────────────────────────────────────────────────────────────
     # Using qdrant-client WITHOUT the fastembed extra to avoid the pinning conflict.
     # fastembed 0.4.2 uses mmh3 3.x which has pre-built Windows wheels (no MSVC needed).
@@ -39,7 +39,7 @@ dependencies = [
     "opentelemetry-sdk==1.29.0",
     "opentelemetry-exporter-otlp-proto-http==1.29.0",
     "opentelemetry-instrumentation-fastapi==0.50b0",
-    "langsmith==0.2.10",
+    "langsmith>=0.3.32",
     # ── Evaluation ───────────────────────────────────────────────────────────
     "ragas==0.2.8",
     "datasets==3.2.0",
